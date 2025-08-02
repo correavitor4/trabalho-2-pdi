@@ -17,7 +17,7 @@ def suavizacao_mediana(image: np.array, kernel_size: int = 3) -> np.array:
 
     image_height, image_width = image.shape
 
-    res = np.zeros_like(image, dtype=np.float32)
+    res = np.zeros_like(image, dtype=image.dtype)
 
     for i in range(border_limit, image_height - border_limit):
         for j in range(border_limit, image_width - border_limit):
